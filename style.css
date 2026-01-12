@@ -1,0 +1,23 @@
+.cell{
+    height: 100px;
+    width: 75px;
+    border: 3px solid;
+    box-shadow: 0 0 0 3px;
+    line-height: 100px;
+    font-size: 50px;
+    cursor: pointer;
+    background-color: rgb(173, 119, 224)
+}
+#game{
+    font-family: "permanent Marker",cursive;
+    text-align: center;
+}
+#container{
+       display: grid;
+       grid-template-columns: repeat(3,auto);
+       width: 225px;
+       margin: auto;
+}
+body{
+    background-color: rgb(159, 159, 244);
+}
